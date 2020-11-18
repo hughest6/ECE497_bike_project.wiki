@@ -1,1 +1,0 @@
-battery bank design and weight considerations
