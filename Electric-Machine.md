@@ -10,7 +10,7 @@ The EMRAX 228 Axial Flux motor offers a small package with a powerful continuous
 
 |![dimensions](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/emrax_228-768x323.png)|
 |:--:|
-|*Fig 2, EMRAX 228 Dimensions|
+|*Fig 2, EMRAX 228 Dimensions*|
 
 ### RATIONAL
 The 228 is offered in a few different cooling modes, air, mixed, and water cooling only. For this machine, it seems that air cooling would offer the greatest advantage due to not having to waste mechanical power on additional pumping and cooling equipment. The air-cooled model is also the cheapest, coming in at $2490.00. While this is quite expensive, the benefits gained from the package size and performance are vast. EMRAX also offers larger models like the 268, but this model is almost twice as expensive at $4,490.00. Due to this large price gap, it seems the most practical solution is the 228, at least for the first iteration of vehicle. 
@@ -20,4 +20,6 @@ Another great advantage is the size and weight of the motor. The entire package 
 ### EFFICIENCY
 The EMRAX 228 also offers a great efficiency curve over most of its continuous torque rating. The motor is able to achieve ~95% efficiency from 1000 rpm to 5500 rpm. The 228 also keeps an efficiency rating of at least 90% for most of its torque rpm combinations. See the chart below provided from the EMRAX datasheet for more information.
 
-![Eff](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/228%20eff.PNG)
+|![Eff](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/228%20eff.PNG)|
+|:--:|
+|*Fig 3, Motor Efficiency*|
