@@ -1,2 +1,11 @@
+##PROJECT
 * [Home](https://github.com/hughest6/ECE497_bike_project/wiki)
 * [Mechanical Design](https://github.com/hughest6/ECE497_bike_project/wiki/Mechanical-Design)
+* [Electric Machine](https://github.com/hughest6/ECE497_bike_project/wiki/Electric-Machine)
+* [Battery Design](https://github.com/hughest6/ECE497_bike_project/wiki/Battery-Design)
+* [Sim Results](https://github.com/hughest6/ECE497_bike_project/wiki/Simulation-Results)
+* [Project Results](https://github.com/hughest6/ECE497_bike_project/wiki/Project-Results)
+##BOUNS
+* [Onyx Bike](https://github.com/hughest6/ECE497_bike_project/wiki/BONUS:-Onyx-Bike-Comparison)
+* [Local Tracks](https://github.com/hughest6/ECE497_bike_project/wiki/BONUS:-Local-Tracks)
+* [Cost Analysis](https://github.com/hughest6/ECE497_bike_project/wiki/BONUS:-Cost-Analysis)
