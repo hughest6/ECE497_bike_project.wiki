@@ -4,6 +4,19 @@ The frame of the bike is a crucial part for designing an electric motorcycle. Th
 ### SELECTION
 Honda's CMX250C, also called Honda Rebel, is an affordable, cruiser style bike that meets the criteria for our electric motorcycle. This frame can easily be found online priced anywhere between $150-$400. The cruiser style frame offers a large area to fit the electric modifications and still has a competitive aerodynamic body. 
 
-|![frame](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/Hondarebel250.jpg)|
+|![bike](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/Hondarebel250.jpg)|
 |:--:|
 |*Fig 1, Honda CMX250C*|
+
+|![frame](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/s-l300.jpg)|
+|:--:|
+|*Fig 2, Honda CMX250C Frame*|
+
+### Specifications
+The 2009 Honda Rebel has the following specifications as an ICE:
+* Power: 19.04 HP @ 8250 RPM
+* Torque: 17.30 Nm @ 5500 RPM
+* Top Speed: 70 mph
+* Acceleration: 0-60mph in 11 seconds 
+Sources: https://www.topspeed.com/motorcycles/motorcycle-reviews/honda/2009-honda-rebel-ar68276.html
+         https://www.zeroto60times.com/vehicle-make/honda-motorcycles-0-60-mph-times/
