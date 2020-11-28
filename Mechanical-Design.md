@@ -18,6 +18,9 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 * Torque: 17.30 Nm @ 5500 RPM
 * Top Speed: 70 mph
 * Acceleration: 0-60mph in 11 seconds 
+* Curb mass: 311 lbs
+* Chassis weight:  ~200 lbs (Engine weight: 84.9 lbs)
 
 Sources: https://www.topspeed.com/motorcycles/motorcycle-reviews/honda/2009-honda-rebel-ar68276.html
          https://www.zeroto60times.com/vehicle-make/honda-motorcycles-0-60-mph-times/
+         2009 Honda Rebel 250 Service Manual
