@@ -1,1 +1,2 @@
-work regarding onyx bike, both bike characteristics as well as contacting the company
+*** INTRODUCTION
+The Onyx Electric motorbike is a high performing "moped" made in San Francisco, California. The bike offers 
