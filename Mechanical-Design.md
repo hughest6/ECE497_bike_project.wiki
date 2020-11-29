@@ -24,7 +24,7 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 ### CAD Model
 An AutoCAD model of the Rebel 250 chassis was created to better understand how to make the best use of the chassis. This model was created by importing a side looking image of the chassis into CAD, and then scaled to size using the known wheelbase dimensions. Having a CAD model of the chassis will help when trying to determine size and placement of the motor, battery, and other supporting components. See the chassis image below for frame dimensions.
 
-|![CAD model(https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/chassis%20dimensions.PNG)|
+|![CAD model](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/chassis%20dimensions.PNG)|
 |:--:|
 |*Fig 3, CAD Model*|
 
