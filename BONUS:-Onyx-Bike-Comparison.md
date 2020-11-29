@@ -7,6 +7,8 @@ The ONYX Electric motorbike is a high performing "moped" made in San Francisco, 
 
 ### Known Specifications
 ONYX motorbike has the following specifications:
+* Motor: 205MM HUB Motor (BLDC)
+* Battery: 72V 23AH Li-ion Battery Pack
 * Max Speed: 60 mph
 * Acceleration 0-30mph: 4.0 seconds
 * Max Torque: 182Nm
