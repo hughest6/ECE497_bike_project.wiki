@@ -7,3 +7,10 @@
 
 [4]     “18650 Battery Store: 3.7V Li-ion Rechargeable Cells, Chargers, Batter,” 18650BatteryStore.com. [Online]. Available: 
         https://www.18650batterystore.com/. [Accessed: 29-Nov-2020]. 
+
+[5]     A. J. (Mechanical), G. P. E. (Mechanical), mirekp (Mechanical), T. (Mechanical), E. M. (Mechanical), and M. R. R. (Mechanical), “Gear vs Chain 
+        efficiency,” Engineering forums for professionals, 12-Oct-2003. [Online]. Available: https://www.eng-tips.com/viewthread.cfm?qid=74637. [Accessed: 
+        29-Nov-2020]. 
+
+[6]    “Rolling Resistance,” Engineering Toolbox, 2008. [Online]. Available: https://www.engineeringtoolbox.com/rolling-friction-resistance-d_1303.html. 
+       [Accessed: 29-Nov-2020]. 
