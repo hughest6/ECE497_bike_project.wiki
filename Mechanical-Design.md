@@ -12,7 +12,7 @@ Honda's CMX250C, also called Honda Rebel, is an affordable, cruiser style bike t
 |:--:|
 |*Fig 2, Honda CMX250C Frame*|
 
-### Specifications
+### SPECIFICATIONS
 The 2009 Honda Rebel has the following specifications as an ICE:
 * Power: 19.04 HP @ 8250 RPM
 * Torque: 17.30 Nm @ 5500 RPM
@@ -21,7 +21,7 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 * Curb mass: 311 lbs
 * Chassis weight:  ~80 lbs (Engine weight: 84.9 lbs)
 
-### CAD Model
+### CAD MODEL
 An AutoCAD model of the Rebel 250 chassis was created to better understand how to make the best use of the chassis. This model was created by importing a side looking image of the chassis into CAD, and then scaled to size using the known wheelbase dimensions. Having a CAD model of the chassis will help when trying to determine size and placement of the motor, battery, and other supporting components. See the chassis image below for frame dimensions.
 
 |![CAD model](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/chassis%20dimensions.PNG)|
