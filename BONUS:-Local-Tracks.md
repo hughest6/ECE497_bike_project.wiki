@@ -1,1 +1,2 @@
-Info regarding local tracks and willingness to allow for testing
+## RESULTS
+unfortunately, local tracks are not too responsive to email. The team reached out to both Kilkare Raceway and Edgewater Motorsports Park through the respective websites, and only Edgewater replied. The response from Edgewater was simply asking for more information and after replying, no more communication was had. It may be best for future teams to either call or go to the tracks in person for better results.
