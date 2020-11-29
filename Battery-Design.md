@@ -14,3 +14,11 @@ Samsung 35E 18650 Battery, 3500mAh, 8A, 3.6V, Grade A Lithium-ion (INR18650-35E)
 Datasheet in github repo
 
 ### PACK DESIGN
+Designing the battery pack involves consideration of size and total power output. The selected EMRAX 228 motor requires 500 volts for the selected application mode. Therefore at 3.6 volts per battery, the number of batteries in series must be at least 139. For easier pack design and to account for some voltage drop through the system, a total of 144 batteries will be used for combined output of 518.4 volts. Each cell can store 3500 mAh of charge, so for 144 batteries, the total available storage is 1.81 kWh. This may seem significant, but a Tesla P100D has a total storage capacity of 100 kWh. Therefore, parallel combinations of this series capacity must be employed. A total of 6 sets of series batteries will offer a pack capacity of 10.88 kWh which is plenty of power to do trials with. The EMRAX 228 operates at 50kW continuous, so the bike could be under acceleration for a total of ~13 minutes. 
+
+With 6 sets of 144 batteries, a total of 864 batteries will have to be fit onto the bike chassis. To see how this could work, the bike chassis has been modeled in AutoCAD 2020 using a side profile image and the dimension of the wheelbase. From this, the chassis can be modeled and used to see how the motor and battery could fit. The image below shows the results of this process.
+
+|![battery](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/batterypack.PNG)|
+|:--:|
+|*Fig 1, Battery Pack Chassis Fit*|
+
