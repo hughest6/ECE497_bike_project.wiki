@@ -5,6 +5,7 @@
 * [Battery Design](https://github.com/hughest6/ECE497_bike_project/wiki/Battery-Design)
 * [Sim Results](https://github.com/hughest6/ECE497_bike_project/wiki/Simulation-Results)
 * [Project Results](https://github.com/hughest6/ECE497_bike_project/wiki/Project-Results)
+* [References](https://github.com/hughest6/ECE497_bike_project/wiki/References)
 
 ## BOUNS
 * [Onyx Bike](https://github.com/hughest6/ECE497_bike_project/wiki/BONUS:-Onyx-Bike-Comparison)
