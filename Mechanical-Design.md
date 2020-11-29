@@ -20,11 +20,19 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 * Acceleration: 0-60mph in 11 seconds 
 * Curb mass: 311 lbs
 * Chassis weight:  ~80 lbs (Engine weight: 84.9 lbs)
+* Rolling Resistance: 10.0058 N
+* Cross-sectional Area: 0.5 square meters
+
+|![drag](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/drag_info.jpg)|
+|:--:|
+|*Fig 3, Drag Force vs Velocity*|
+
+
 
 ### CAD MODEL
 An AutoCAD model of the Rebel 250 chassis was created to better understand how to make the best use of the chassis. This model was created by importing a side looking image of the chassis into CAD, and then scaled to size using the known wheelbase dimensions. Having a CAD model of the chassis will help when trying to determine size and placement of the motor, battery, and other supporting components. See the chassis image below for frame dimensions.
 
 |![CAD model](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/chassis%20dimensions.PNG)|
 |:--:|
-|*Fig 3, CAD Model*|
+|*Fig 4, CAD Model*|
 
