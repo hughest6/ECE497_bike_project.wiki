@@ -14,12 +14,12 @@ Honda's CMX250C, also called Honda Rebel, is an affordable, cruiser style bike t
 
 ### SPECIFICATIONS
 The 2009 Honda Rebel has the following specifications as an ICE:
-* Power: 19.04 HP @ 8250 RPM
+* Power: 19.04 HP @ 8250 RPM 
 * Torque: 17.30 Nm @ 5500 RPM
-* Top Speed: 70 mph
-* Acceleration: 0-60mph in 11 seconds 
+* Top Speed: 70 mph [1]
+* Acceleration: 0-60mph in 11 seconds [2]
 * Curb mass: 311 lbs
-* Chassis weight:  ~80 lbs (Engine weight: 84.9 lbs)
+* Chassis weight:  ~80 lbs (Engine weight: 84.9 lbs) [3]
 * Rolling Resistance: 10.0058 N
 * Cross-sectional Area: 0.5 square meters
 
