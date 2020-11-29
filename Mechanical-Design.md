@@ -28,7 +28,3 @@ An AutoCAD model of the Rebel 250 chassis was created to better understand how t
 |:--:|
 |*Fig 3, CAD Model*|
 
-Sources: 
-* https://www.topspeed.com/motorcycles/motorcycle-reviews/honda/2009-honda-rebel-ar68276.html
-* https://www.zeroto60times.com/vehicle-make/honda-motorcycles-0-60-mph-times/
-* 2009 Honda Rebel 250 Service Manual
