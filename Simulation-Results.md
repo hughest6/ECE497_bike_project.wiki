@@ -1,0 +1,16 @@
+### PARAMETERS
+
+
+### IMPEDING FORCES
+
+
+### MOTOR SETUP
+
+
+### LOSSES
+
+
+### SIM LOOP
+
+
+### RESULTS
