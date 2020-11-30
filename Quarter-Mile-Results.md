@@ -67,7 +67,7 @@ peak = table2array(torque(:,3)).';
 cont_t = interp1(rpm, cont, int_rpm);
 peak_t = interp1(rpm, peak, int_rpm);
 ```
-|![pic1](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/torque.jpg)|
+|<img src="https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/torque.jpg" alt="drawing" width="600"/>|
 |:--:|
 |*Fig 1, Peak & Continuous Torque*|
 
@@ -136,12 +136,12 @@ kWh used as percent of total: 2.12%.
 ```
 
 The following shows a graph of acceleration, velocity, and total distance traveled with respect to time. The bike finishes the quarter mile in 14.6 seconds at a velocity of 118 mph. 
-|![pic2](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/accel%20results.jpg)|
+|<img src="https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/accel%20results.jpg" alt="drawing" width="600"/>|
 |:--:|
 |*Fig 2, Accel, Distance, Time*|
 
 The motor rpm is never high enough in this simulation for the motor to leave the constant torque zone.
-|![pic3](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/torque_info.jpg)|
+|<img src="https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/torque_info.jpg" alt="drawing" width="600"/>|
 |:--:|
 |*Fig 3, Motor Torque Output*|
 
