@@ -5,7 +5,7 @@
 * [Battery Design](https://github.com/hughest6/ECE497_bike_project/wiki/Battery-Design)
 * Simulation Results
     * [Battery](https://github.com/hughest6/ECE497_bike_project/wiki/Battery-Calculations)
-    * [Quarter Mile](https://github.com/hughest6/ECE497_bike_project/wiki/Simulation-Results)
+    * [Quarter Mile](https://github.com/hughest6/ECE497_bike_project/wiki/Quarter-Mile-Results)
     * [PSIM](https://github.com/hughest6/ECE497_bike_project/wiki/PSIM-Results)
 * [Project Results](https://github.com/hughest6/ECE497_bike_project/wiki/Project-Results)
 * [References](https://github.com/hughest6/ECE497_bike_project/wiki/References)
