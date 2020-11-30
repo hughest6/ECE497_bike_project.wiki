@@ -45,7 +45,7 @@ rr = coeff_rr * grav * total_mass;
 The resulting rolling resistance is : 10.0058
 ```
 The drag force is calculated according to the current vehicle velocity.
-```
+```Matlab
 function drag_force = drag(vel)
     rho = 1.3;
     cd = 0.25;
