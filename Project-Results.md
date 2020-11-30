@@ -21,4 +21,4 @@ Power Elec. : ~$500.00
 Total       : $6486.00
 ```
 
-The total performance of the bike seems to be a great platform for a first iteration of bike for a university team. The cost is not out of question as well. Another great part of this potential project is the amount of exposure students get to real components on a vehicle. Overall this feels like a great bike to start a team at Miami University.
+The total performance of the bike seems to be a great platform for a first iteration of bike for a university team. The bike's performance seems realistic from simulation and also seems like it would not be too aggressive for a first iteration bike for the team. The vehicle's weight is comparable to the base bike, the acceleration is quick but not impractical, and the cost is not out of question as well. Another great part of this potential project is the amount of exposure students get to real components on a vehicle. Overall this feels like a great bike to start a team at Miami University.
