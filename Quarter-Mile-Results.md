@@ -1,3 +1,6 @@
+### INTRODUCTION
+A quarter mile simulation is a great way of understanding the performance of the bike based on the selected components. This simulation is completed in Matlab and calculations are carried out ever 0.1 seconds, giving plenty of resulting data. First, parameters must be set, including the opposing forces and performance of the electric machine. Then the simulation is completed for a quarter mile, with many different performance aspects plotted.
+
 ### PARAMETERS
 Initial parameters are important to make code easier to modify. The following code block shows some of the most important constants that will be used throughout the code.
 ```Matlab
