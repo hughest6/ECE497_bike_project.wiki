@@ -8,6 +8,10 @@ Honda's CMX250C, also called Honda Rebel, is an affordable, cruiser style bike t
 |:--:|
 |*Fig 1, Honda CMX250C*|
 
+|<img src="https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/Hondarebel250.jpg" alt="drawing" width="200"/>|
+|:--:|
+|*Fig 1, Honda CMX250C*|
+
 |![frame](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/s-l300.jpg)|
 |:--:|
 |*Fig 2, Honda CMX250C Frame*|
