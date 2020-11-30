@@ -51,12 +51,7 @@ Rho is the density of air, and cd is the coefficient of drag. Both of these were
 |:--:|
 |*Fig 3, Drag Force vs Velocity*|
 
-## SELECTION INFLUENCE
-### ELECTRIC MACHINE
-
-### BATTERY PACK
-
-### CAD MODEL
+## CAD MODEL
 An AutoCAD model of the Rebel 250 chassis was created to better understand how to make the best use of the chassis. This model was created by importing a side looking image of the chassis into CAD, and then scaled to size using the known wheelbase dimensions. Having a CAD model of the chassis will help when trying to determine size and placement of the motor, battery, and other supporting components. See the chassis image below for frame dimensions. This schematic came in handy when trying to determine a reasonable battery pack to fit the frame. To see how the battery pack came out, check out the [Battery Design](https://github.com/hughest6/ECE497_bike_project/wiki/Battery-Design) section for more information. The CAD file is also available in the repository for anyone who would like to use it as a starting point for future projects.
 
 |![CAD model](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/chassis%20dimensions.PNG)|
