@@ -42,3 +42,14 @@ weight = pack_count * bat_weight / 1000; %kg
 ```
 
 ### RESULTS
+Results for this battery pack are interesting. The pack is able to operate under load for ~26 minutes which is more than enough time for testing over longer periods of time. The pack volume is also promising at only 1332 cubic inches which includes a fill factor of 1.2. The pack is expensive at $2980 but any battery pack of this size would cost a similar if not more amount depending on the type of batteries used. 
+```Matlab
+Pack Length (in)      : 8.50.
+Pack Width (in)       : 10.24.
+Pack Height (in)      : 12.76.
+Pack Volume (in^3)    : 1332.46.
+Pack Count (num cells): 864.00.
+Pack Weight (kg)      : 43.20.
+Pack Cost (USD)       : 2980.80.
+Pack Op Duration (min): 26.25.
+```
