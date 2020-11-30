@@ -55,7 +55,7 @@ end
 ```
 ### MOTOR SETUP
 The motor is simulated using information pulled from the available datasheet. The graph from the datasheet shows the motor's torque and power usage. Individual torque points where estimated and put into an Excel spreadsheet to be later imported into Matlab. Once imported into Matlab, the values where interpolated to give more available points for simulation. This allowed for finer selection of torque over different rpm ranges. The image below also shows the imported continuous and peak torque output over the motor's usable rpm range.
-```
+```Matlab
 % Torque info from excel table
 torque = readtable('torque.xlsx');
 int_rpm = 0:20:5500;
@@ -72,9 +72,62 @@ peak_t = interp1(rpm, peak, int_rpm);
 |*Fig 1, Peak & Continuous Torque*|
 
 ### LOSSES
-
+Losses in the vehicles drivetrain have been included in this simulation. The motor efficiency and gear reduction efficiency have been estimated from the motors spec sheet, and the gear reduction from [5]. 
+```Matlab
+% Efficiency
+motor_eff = 0.95; % From data sheet
+gear_eff = 0.97; % From internet source
+sys_eff = motor_eff * gear_eff;
+```
 
 ### SIM LOOP
+The simulation is completed using a while loop and multiple arrays are created to hold the pertinent info. Instantaneous acceleration, velocity, and distance are all stored as well as the current torque value being used, and the drag force for the current velocity. The timestep for this simulation is 0.1 seconds and the loop continues until the bike has traveled a quarter mile. Once the quarter mile is complete, the time can be found by dividing the total number of array entries by 10. 
 
+
+```Matlab
+% Initialize values for acceleration, velocity, and distance
+total_dist = 0;
+vel(1) = 0;
+dist(1) = 0;
+ac(1) = 0;
+tor_info(1) = peak_t(1);
+drag_info(1) = 0;
+iteration = 1;
+
+% Loop for calculating instantaneous values and storing them
+while total_dist < 402.336
+    % determine index of current rpm and store in index
+    fpm = vel(iteration) * 196.85;
+    motor_rpm = (fpm / (w_diam / 12))*g_ratio;
+    [val, index] = min(abs(rpm - motor_rpm));
+    
+    % Use index of current rpm to find current peak torque
+    tor = peak_t(index);
+    tor_info(iteration+1) = tor;
+    
+    % Find the net force on the bike
+    f_motor = ((g_ratio * tor) / w_diam_m)*sys_eff;
+    dra = drag(vel(iteration));
+    drag_info(iteration+1) = dra;
+    f_net =  f_motor - dra - rr;
+    accel = f_net / total_mass;
+    
+    % Store the current acceleration, velocity, and Distance
+    ac(iteration+1) = accel;
+    vel(iteration+1) = vel(iteration) + accel*t_step;
+    dist(iteration+1) = trapz(t_step, vel);
+    
+    % Keep running tally of total distance for loop duration
+    total_dist = trapz(t_step, vel);
+    iteration = iteration + 1;
+end
+```
 
 ### RESULTS
+
+
+
+
+
+
+
