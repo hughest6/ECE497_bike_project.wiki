@@ -124,10 +124,21 @@ end
 ```
 
 ### RESULTS
+The results of the simulation are promising. The bike is able to complete the quarter mile in 14.6 seconds and only uses 230 watt hours of power. This was calculated from determining the total available drive time at maximum kW consumption, and then using this as a ratio for the time it takes to complete the quarter mile. 
 
+```Matlab
+Quarter Mile Time (sec): 14.60.
+Motor Max kW: 24.88.
+Total Available Run Time (min): 26.23.
+Total kWh Available: 10.88.
+kWh used: 0.23.
+kWh used as percent of total: 2.12%.
+```
 
-
-
+The following shows a graph of acceleration, velocity, and total distance traveled with respect to time.
+|![pic2](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/accel%20results.jpg)|
+|:--:|
+|*Fig 2, Accel, Distance, Time*|
 
 
 
