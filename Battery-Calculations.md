@@ -34,6 +34,8 @@ pack_len = cell_len;
 pack_height = cell_height * num_cells;
 pack_count = cell_count * num_cells;
 pack_kwh = pack_count * watt_hours / 1000;
+pack_voltage = cell_count * voltage;
+pack_amps = num_cells * 8;
 
 %% PERFORMANCE CHARACTERISTICS
 op_time = (pack_kwh/cont_power) * 60;
@@ -44,6 +46,9 @@ weight = pack_count * bat_weight / 1000; %kg
 ### RESULTS
 Results for this battery pack are interesting. The pack is able to operate under load for ~26 minutes which is more than enough time for testing over longer periods of time. The pack volume is also promising at only 1332 cubic inches which includes a fill factor of 1.2. The pack is expensive at $2980 but any battery pack of this size would cost a similar if not more amount depending on the type of batteries used. 
 ```Matlab
+Pack kWh (kWh)        : 10.89.
+Pack Voltage (v)      : 518.40.
+Pack Amperage (A)     : 48.00.
 Pack Length (in)      : 8.50.
 Pack Width (in)       : 10.24.
 Pack Height (in)      : 12.76.
