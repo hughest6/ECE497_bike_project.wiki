@@ -51,7 +51,10 @@ Rho is the density of air, and cd is the coefficient of drag. Both of these were
 |:--:|
 |*Fig 3, Drag Force vs Velocity*|
 
+## SELECTION INFLUENCE
+### ELECTRIC MACHINE
 
+### BATTERY PACK
 
 ### CAD MODEL
 An AutoCAD model of the Rebel 250 chassis was created to better understand how to make the best use of the chassis. This model was created by importing a side looking image of the chassis into CAD, and then scaled to size using the known wheelbase dimensions. Having a CAD model of the chassis will help when trying to determine size and placement of the motor, battery, and other supporting components. See the chassis image below for frame dimensions. The CAD file is also available in the repository for anyone who would like to use it as a starting point for future projects.
