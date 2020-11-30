@@ -135,10 +135,14 @@ kWh used: 0.23.
 kWh used as percent of total: 2.12%.
 ```
 
-The following shows a graph of acceleration, velocity, and total distance traveled with respect to time.
+The following shows a graph of acceleration, velocity, and total distance traveled with respect to time. The bike finishes the quarter mile in 14.6 seconds at a velocity of 118 mph. 
 |![pic2](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/accel%20results.jpg)|
 |:--:|
 |*Fig 2, Accel, Distance, Time*|
 
+The motor rpm is never high enough in this simulation for the motor to leave the constant torque zone.
+|![pic3](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/torque_info.jpg)|
+|:--:|
+|*Fig 3, Motor Torque Output*|
 
 
