@@ -54,7 +54,22 @@ function drag_force = drag(vel)
 end
 ```
 ### MOTOR SETUP
+The motor is simulated using information pulled from the available datasheet. The graph from the datasheet shows the motor's torque and power usage. Individual torque points where estimated and put into an Excel spreadsheet to be later imported into Matlab. Once imported into Matlab, the values where interpolated to give more available points for simulation. This allowed for finer selection of torque over different rpm ranges. The image below also shows the imported continuous and peak torque output over the motor's usable rpm range.
+```
+% Torque info from excel table
+torque = readtable('torque.xlsx');
+int_rpm = 0:20:5500;
+rpm = table2array(torque(:,1)).';
+cont = table2array(torque(:,2)).';
+peak = table2array(torque(:,3)).';
 
+% Interpolated torque values 
+cont_t = interp1(rpm, cont, int_rpm);
+peak_t = interp1(rpm, peak, int_rpm);
+```
+|![pic1](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/torque.jpg)|
+|:--:|
+|*Fig 1, Peak & Continuous Torque*|
 
 ### LOSSES
 
