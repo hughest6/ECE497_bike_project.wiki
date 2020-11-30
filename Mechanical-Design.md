@@ -23,7 +23,8 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 * Rolling Resistance: 10.0058 N
 * Cross-sectional Area: 0.5 square meters
 
-### OPPOSING FORCES
+## OPPOSING FORCES
+### ROLLING RESISTANCE
 For this bike, the rolling resistance and aerodynamic resistance will be considered. This calculation seems to be more straight forward than trying to produce EPA coefficients. A coefficient of rolling resistance is needed to determine the total rolling resistance opposing force. This is estimated from [6] to be ~0.005. This number was selected because it falls right between a pedal bike and a full size vehicle, which should be accurate enough for a motorcycle. Using this coefficient, the total rolling resistance can be found from the following equation.
 
 ```Matlab
@@ -35,6 +36,19 @@ where the total mass is 204.2 kg. The mass was calculated using 6 different esti
 ```
 Rolling Resistance (N) : 10.0058
 ```
+
+### AERODYNAMIC DRAG
+Aerodynamic drag is not as straight forward as rolling resistance due to the value changing based on speed. Because of this, a Matlab function was created which takes in the current vehicle velocity and produces a resulting drag force. 
+```Matlab
+function drag_force = drag(vel)
+    rho = 1.3;
+    cd = 0.25;
+    af = 0.5;
+    drag_force = 0.5 * rho * cd * af * (vel ^2);
+end
+```
+Rho is the density of air, and cd is the coefficient of drag. Both of these were estimated from information found on the Vehicle Kinematics lecture notes from class. Af is the frontal area of the vehicle, which is estimated to be 1 meter tall by 0.5 meters wide. The following plot was found using the quarter mile information and shows the aerodynamic drag starts to increase greatly as speed increases.
+
 |![drag](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/drag_info.jpg)|
 |:--:|
 |*Fig 3, Drag Force vs Velocity*|
