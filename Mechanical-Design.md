@@ -23,6 +23,18 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 * Rolling Resistance: 10.0058 N
 * Cross-sectional Area: 0.5 square meters
 
+### OPPOSING FORCES
+For this bike, the rolling resistance and aerodynamic resistance will be considered. This calculation seems to be more straight forward than trying to produce EPA coefficients. A coefficient of rolling resistance is needed to determine the total rolling resistance opposing force. This is estimated from [6] to be ~0.005. This number was selected because it falls right between a pedal bike and a full size vehicle, which should be accurate enough for a motorcycle. Using this coefficient, the total rolling resistance can be found from the following equation.
+
+```Matlab
+% Rolling Resistance
+coeff_rr = 0.005;
+rr = coeff_rr * grav * total_mass;
+```
+where the total mass is 204.2 kg. The mass was calculated using 6 different estimated weights. See the [Quarter Mile](https://github.com/hughest6/ECE497_bike_project/wiki/Quarter-Mile-Results) for more information. The resulting rolling resistance is as follows.
+```
+Rolling Resistance (N) : 10.0058
+```
 |![drag](https://github.com/hughest6/ECE497_bike_project/blob/master/wiki_images/drag_info.jpg)|
 |:--:|
 |*Fig 3, Drag Force vs Velocity*|
