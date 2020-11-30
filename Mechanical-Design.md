@@ -20,8 +20,6 @@ The 2009 Honda Rebel has the following specifications as an ICE:
 * Acceleration: 0-60mph in 11 seconds [2]
 * Curb mass: 311 lbs
 * Chassis weight:  ~80 lbs (Engine weight: 84.9 lbs) [3]
-* Rolling Resistance: 10.0058 N
-* Cross-sectional Area: 0.5 square meters
 
 ## OPPOSING FORCES
 ### ROLLING RESISTANCE
