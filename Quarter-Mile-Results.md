@@ -36,8 +36,23 @@ g_ratio = 2.5;
 ```
 
 ### IMPEDING FORCES
+The two major impeding forces are the rolling resistance and drag force. The rolling resistance is more straight-forward to calculate due to being constant over the entire range of velocities. See the [Mechanical Design](https://github.com/hughest6/ECE497_bike_project/wiki/Mechanical-Design) section for a more thorough discussion.
+```Matlab
+% Rolling Resistance
+coeff_rr = 0.005;
+rr = coeff_rr * grav * total_mass;
 
-
+The resulting rolling resistance is : 10.0058
+```
+The drag force is calculated according to the current vehicle velocity.
+```
+function drag_force = drag(vel)
+    rho = 1.3;
+    cd = 0.25;
+    af = 0.5;
+    drag_force = 0.5 * rho * cd * af * (vel ^2);
+end
+```
 ### MOTOR SETUP
 
 
